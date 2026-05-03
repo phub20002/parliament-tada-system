@@ -1,0 +1,39 @@
+name: parliament_tada_system
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.9
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+  provider: ^6.1.5+1
+  go_router: ^17.1.0
+  file_picker: ^10.3.10
+  http: ^1.6.0
+  excel: ^4.0.6
+  csv: ^7.1.0
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  pdf: ^3.11.1
+  universal_html: ^2.2.4
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/na_logo.png
