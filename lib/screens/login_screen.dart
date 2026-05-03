@@ -385,7 +385,9 @@ class _LoginScreenState extends State<LoginScreen>
                             size: const Size(190, 190),
                             painter: _DashedRingPainter(
                               radius: 92,
-                              color: const Color(0xFFC9A84C).withValues(alpha: 0.25),
+                              color: const Color(
+                                0xFFC9A84C,
+                              ).withValues(alpha: 0.25),
                               dashCount: 36,
                             ),
                           ),
@@ -400,7 +402,9 @@ class _LoginScreenState extends State<LoginScreen>
                             size: const Size(160, 160),
                             painter: _DashedRingPainter(
                               radius: 76,
-                              color: const Color(0xFF1A3A6B).withValues(alpha: 0.4),
+                              color: const Color(
+                                0xFF1A3A6B,
+                              ).withValues(alpha: 0.4),
                               dashCount: 24,
                             ),
                           ),
@@ -632,7 +636,9 @@ class _LoginScreenState extends State<LoginScreen>
           height: 28,
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            border: Border.all(color: const Color(0xFFC9A84C).withValues(alpha: 0.4)),
+            border: Border.all(
+              color: const Color(0xFFC9A84C).withValues(alpha: 0.4),
+            ),
             color: const Color(0xFFC9A84C).withValues(alpha: 0.08),
           ),
           child: Icon(icon, size: 13, color: const Color(0xFFC9A84C)),
@@ -794,11 +800,11 @@ class _LoginScreenState extends State<LoginScreen>
                     Text(
                       'Developed by Phub Tshering',
                       textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 10,
-                        color: Colors.white.withValues(alpha: 0.25),
+                      style: const TextStyle(
+                        fontSize: 14,
+                        color: Colors.white,
                         letterSpacing: 0.8,
-                        fontWeight: FontWeight.w400,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                   ],
@@ -1118,7 +1124,9 @@ class _LoginScreenState extends State<LoginScreen>
         decoration: BoxDecoration(
           color: const Color(0xFFC9A84C).withValues(alpha: 0.07),
           borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: const Color(0xFFC9A84C).withValues(alpha: 0.2)),
+          border: Border.all(
+            color: const Color(0xFFC9A84C).withValues(alpha: 0.2),
+          ),
         ),
         child: Row(
           children: [
@@ -1392,11 +1400,15 @@ class _LoginScreenState extends State<LoginScreen>
             ),
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(10),
-              borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.08)),
+              borderSide: BorderSide(
+                color: Colors.white.withValues(alpha: 0.08),
+              ),
             ),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(10),
-              borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.08)),
+              borderSide: BorderSide(
+                color: Colors.white.withValues(alpha: 0.08),
+              ),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(10),
